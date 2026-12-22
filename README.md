@@ -15,7 +15,7 @@ So, I built TokenXray as a visual learning resource — something I can revisit 
 
 The complete process visualized in TokenXray:
 
-![TokenXray Tokenization Pipeline](assets/tokenization-flowchart.svg)
+![TokenXray Tokenization Pipeline](assets/tokenxray-tokenization-flowchart.svg)
 
 ## 🛠️ Built With
 
