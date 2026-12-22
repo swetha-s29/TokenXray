@@ -1,9 +1,9 @@
-# 🔬 TokenXray
-### An Interactive Tokenization Visualizer
+# 🔬 *TokenXray*
+### *An Interactive Tokenization Visualizer*
 
 A visual learning project built to understand how raw text is transformed into model-ready input through the tokenization process.
 
-**[Explore the Interactive Demo](https://tokenxray.streamlit.app/)**
+🚀 **[Explore the Interactive Demo (*CLICK HERE*)](https://tokenxray.streamlit.app/)**
 
 ## 💡 Why TokenXray?
 
@@ -19,16 +19,27 @@ The complete process visualized in TokenXray:
 
 ## 🛠️ Built With
 
-- Python
-- Streamlit
-- Hugging Face Transformers
-- BERT (WordPiece Tokenizer)
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Streamlit | Interactive web interface |
+| Hugging Face Transformers | Tokenization implementation |
+| BERT | Pre-trained tokenizer model |
+| WordPiece | Subword tokenization algorithm |
 
-## 🚀 Explore
+## ✨ Key Features
 
-**[Open the Interactive Application](https://tokenxray.streamlit.app/)**
+- Step-by-step visualization of the tokenization pipeline.
+- Interactive text input and token analysis.
+- Token-to-ID mapping.
+- Visualization of special tokens, padding and truncation.
+- Attention mask generation.
+- Final model-ready input representation.
 
-**[View Source Code on GitHub](https://github.com/swetha-s29/TokenXray)**
+## 🚀 Explore the Project
+
+- **Live Demo:** [TokenXray](https://tokenxray.streamlit.app/)
+- **Source Code:** [GitHub Repository](https://github.com/swetha-s29/TokenXray)
 
 ---
 
