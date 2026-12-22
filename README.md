@@ -3,21 +3,21 @@
 
 A visual learning project built to understand how raw text is transformed into model-ready input through the tokenization process.
 
-🚀 **[Explore the Interactive Demo (*CLICK HERE*)](https://tokenxray.streamlit.app/)**
+🚀 **[Explore the Interactive Demo (* CLICK HERE *)](https://tokenxray.streamlit.app/)**
 
-## 💡 Why TokenXray?
+### *Why TokenXray?*
 
 I learn best by visualizing concepts step by step. While exploring tokenization in NLP, I wanted a way to see what happens behind the scenes instead of just reading about it.
 
 So, I built TokenXray as a visual learning resource something I can revisit whenever I need to understand or refresh these concepts, and something other learners can explore too.
 
-## 🔄 Tokenization Pipeline
+### *Tokenization Pipeline*
 
 The complete process visualized in TokenXray:
 
 ![TokenXray Tokenization Pipeline](assets/tokenxray-tokenization-flowchart.svg)
 
-## 🛠️ Built With
+### *Built With*
 
 | Technology | Purpose |
 |---|---|
@@ -27,7 +27,7 @@ The complete process visualized in TokenXray:
 | BERT | Pre-trained tokenizer model |
 | WordPiece | Subword tokenization algorithm |
 
-## ✨ Key Features
+### *Key Features*
 
 - Step-by-step visualization of the tokenization pipeline.
 - Interactive text input and token analysis.
@@ -36,11 +36,13 @@ The complete process visualized in TokenXray:
 - Attention mask generation.
 - Final model-ready input representation.
 
-## 🚀 Explore the Project
+### *Explore the Project*
 
 - **Live Demo:** [TokenXray](https://tokenxray.streamlit.app/)
 - **Source Code:** [GitHub Repository](https://github.com/swetha-s29/TokenXray)
 
 ---
 
-*Built as a visual learning experiment to make NLP concepts easier to understand.*
+## *Built as a visual learning experiment to make NLP concepts easier to understand.*
+
+*- By Swetha S*
