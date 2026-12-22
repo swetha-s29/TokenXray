@@ -3,7 +3,7 @@
 
 A visual learning project built to understand how raw text is transformed into model-ready input through the tokenization process.
 
-🚀 **[Explore the Interactive Demo (* CLICK HERE *)](https://tokenxray.streamlit.app/)**
+🚀 **[Explore the Interactive Demo (*View by Clicking here*)](https://tokenxray.streamlit.app/)**
 
 ### *Why TokenXray?*
 
