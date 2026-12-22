@@ -9,7 +9,7 @@ A visual learning project built to understand how raw text is transformed into m
 
 I learn best by visualizing concepts step by step. While exploring tokenization in NLP, I wanted a way to see what happens behind the scenes instead of just reading about it.
 
-So, I built TokenXray as a visual learning resource — something I can revisit whenever I need to understand or refresh these concepts, and something other learners can explore too.
+So, I built TokenXray as a visual learning resource something I can revisit whenever I need to understand or refresh these concepts, and something other learners can explore too.
 
 ## 🔄 Tokenization Pipeline
 
