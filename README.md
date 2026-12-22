@@ -43,6 +43,6 @@ The complete process visualized in TokenXray:
 
 ---
 
-## *Built as a visual learning experiment to make NLP concepts easier to understand.*
+## *Built as a visual learning experiment to make NLP concepts easier to understand*
 
 *- By Swetha S*
