@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="940" viewBox="0 0 1500 940">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0c1b30"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#000" flood-opacity=".28"/></filter>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#38bdf8"/></marker>
+</defs>
+<rect width="1500" height="940" rx="28" fill="url(#bg)"/>
+<text x="750" y="82" text-anchor="middle" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="42" font-weight="800">TOKENIZATION PIPELINE</text>
+<text x="750" y="126" text-anchor="middle" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="21">From raw text to model-ready input · BERT / WordPiece example</text>
+<rect x="65" y="165" width="1370" height="44" rx="12" fill="#0c2137" stroke="#244663"/>
+<text x="750" y="194" text-anchor="middle" fill="#38bdf8" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2">TEXT PROCESSING</text>
+<path d="M318 347.5 H333" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M598 347.5 H613" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M878 347.5 H893" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1158 347.5 H1173" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1307.5 473 V555" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M1177 692.5 H1162" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M897 692.5 H882" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M617 692.5 H602" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<path d="M337 692.5 H322" fill="none" stroke="#38bdf8" stroke-width="4" marker-end="url(#arrow)"/>
+<g filter="url(#shadow)">
+<rect x="65" y="230" width="245" height="235" rx="20" fill="#101f35" stroke="#38bdf8" stroke-width="2"/>
+<rect x="83" y="248" width="48" height="38" rx="10" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-opacity=".6"/>
+<text x="107" y="274" text-anchor="middle" fill="#38bdf8" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">01</text>
+<text x="85" y="325" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Text Input</text>
+<path d="M85 346 H290" stroke="#244663" stroke-width="1.5"/>
+<text x="85" y="383" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Raw text entered by the user</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="345" y="230" width="245" height="235" rx="20" fill="#101f35" stroke="#38bdf8" stroke-width="2"/>
+<rect x="363" y="248" width="48" height="38" rx="10" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-opacity=".6"/>
+<text x="387" y="274" text-anchor="middle" fill="#38bdf8" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">02</text>
+<text x="365" y="325" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Normalization</text>
+<path d="M365 346 H570" stroke="#244663" stroke-width="1.5"/>
+<text x="365" y="383" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Clean and standardize text</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="625" y="230" width="245" height="235" rx="20" fill="#101f35" stroke="#38bdf8" stroke-width="2"/>
+<rect x="643" y="248" width="48" height="38" rx="10" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-opacity=".6"/>
+<text x="667" y="274" text-anchor="middle" fill="#38bdf8" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">03</text>
+<text x="645" y="325" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Pre-tokenization</text>
+<path d="M645 346 H850" stroke="#244663" stroke-width="1.5"/>
+<text x="645" y="383" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Split into words and punctuation</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="905" y="230" width="245" height="235" rx="20" fill="#101f35" stroke="#a78bfa" stroke-width="2"/>
+<rect x="923" y="248" width="48" height="38" rx="10" fill="#a78bfa" fill-opacity=".18" stroke="#a78bfa" stroke-opacity=".6"/>
+<text x="947" y="274" text-anchor="middle" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">04</text>
+<text x="925" y="325" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Subword Tokenization</text>
+<path d="M925 346 H1130" stroke="#244663" stroke-width="1.5"/>
+<text x="925" y="383" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Break rare words into subword pieces</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1185" y="230" width="245" height="235" rx="20" fill="#101f35" stroke="#a78bfa" stroke-width="2"/>
+<rect x="1203" y="248" width="48" height="38" rx="10" fill="#a78bfa" fill-opacity=".18" stroke="#a78bfa" stroke-opacity=".6"/>
+<text x="1227" y="274" text-anchor="middle" fill="#a78bfa" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">05</text>
+<text x="1205" y="325" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Vocabulary Lookup</text>
+<path d="M1205 346 H1410" stroke="#244663" stroke-width="1.5"/>
+<text x="1205" y="383" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Map each token to an integer ID</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1185" y="575" width="245" height="235" rx="20" fill="#101f35" stroke="#fbbf24" stroke-width="2"/>
+<rect x="1203" y="593" width="48" height="38" rx="10" fill="#fbbf24" fill-opacity=".18" stroke="#fbbf24" stroke-opacity=".6"/>
+<text x="1227" y="619" text-anchor="middle" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">06</text>
+<text x="1205" y="670" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Special Tokens</text>
+<path d="M1205 691 H1410" stroke="#244663" stroke-width="1.5"/>
+<text x="1205" y="728" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Add [CLS] and [SEP] markers</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="905" y="575" width="245" height="235" rx="20" fill="#101f35" stroke="#fbbf24" stroke-width="2"/>
+<rect x="923" y="593" width="48" height="38" rx="10" fill="#fbbf24" fill-opacity=".18" stroke="#fbbf24" stroke-opacity=".6"/>
+<text x="947" y="619" text-anchor="middle" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">07</text>
+<text x="925" y="670" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Truncation</text>
+<path d="M925 691 H1130" stroke="#244663" stroke-width="1.5"/>
+<text x="925" y="728" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Trim sequences above max length</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="625" y="575" width="245" height="235" rx="20" fill="#101f35" stroke="#fbbf24" stroke-width="2"/>
+<rect x="643" y="593" width="48" height="38" rx="10" fill="#fbbf24" fill-opacity=".18" stroke="#fbbf24" stroke-opacity=".6"/>
+<text x="667" y="619" text-anchor="middle" fill="#fbbf24" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">08</text>
+<text x="645" y="670" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Padding</text>
+<path d="M645 691 H850" stroke="#244663" stroke-width="1.5"/>
+<text x="645" y="728" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">Add [PAD] to reach target length</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="345" y="575" width="245" height="235" rx="20" fill="#101f35" stroke="#34d399" stroke-width="2"/>
+<rect x="363" y="593" width="48" height="38" rx="10" fill="#34d399" fill-opacity=".18" stroke="#34d399" stroke-opacity=".6"/>
+<text x="387" y="619" text-anchor="middle" fill="#34d399" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">09</text>
+<text x="365" y="670" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Attention Mask</text>
+<path d="M365 691 H570" stroke="#244663" stroke-width="1.5"/>
+<text x="365" y="728" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">1 = real token · 0 = padding</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="65" y="575" width="245" height="235" rx="20" fill="#101f35" stroke="#34d399" stroke-width="2"/>
+<rect x="83" y="593" width="48" height="38" rx="10" fill="#34d399" fill-opacity=".18" stroke="#34d399" stroke-opacity=".6"/>
+<text x="107" y="619" text-anchor="middle" fill="#34d399" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">10</text>
+<text x="85" y="670" fill="#e6edf7" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="750">Final Output</text>
+<path d="M85 691 H290" stroke="#244663" stroke-width="1.5"/>
+<text x="85" y="728" fill="#9fb3c8" font-family="Inter,Arial,sans-serif" font-size="15">input_ids + attention_mask</text>
+</g>
+<rect x="65" y="850" width="1370" height="55" rx="14" fill="#0c2137" stroke="#34d399" stroke-width="1.5"/>
+<text x="750" y="885" text-anchor="middle" fill="#34d399" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700">MODEL-READY INPUT  →  Token IDs + Attention Mask</text>
+</svg>
