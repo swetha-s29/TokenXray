@@ -1,4 +1,4 @@
-# 🔬 *TokenXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXray*
+# 🔬 *TokenXXXXXXXXXXXXXXXXXXXXXXXXXXXray*
 ### *An Interactive Tokenization Visualizer*
 
 A visual learning project built to understand how raw text is transformed into model-ready input through the tokenization process.
